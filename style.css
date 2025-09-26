@@ -1,0 +1,131 @@
+/* Reset & base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html,body { height: 100%; }
+body {
+  font-family: "Segoe UI", Roboto, Arial, sans-serif;
+  background-color: hsl(219, 30%, 18%);
+  color: white;
+  line-height: 1.4;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 24px;
+}
+.logo img { width: 140px; height: auto; display: block; }
+
+/* Nav */
+.nav-links { list-style: none; display: flex; gap: 24px; color: antiquewhite; }
+.nav-links li { cursor: pointer; }
+
+/* Hero / intro */
+.underheader {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px 120px;
+  text-align: center;
+}
+.underheader .column { max-width: 900px; display: flex; flex-direction: column; gap: 18px; align-items: center; }
+.intro-img { width: 600px; max-width: 100%; height: auto; display: block; }
+h4 { font-size: 28px; max-width: 700px; }
+.text { color: cadetblue; max-width: 480px; font-size: 14px; }
+
+/* background curvy */
+.bg-curvy { position: absolute; bottom: -40px; left: 50%; transform: translateX(-50%); width: 100%; max-width: 1400px; pointer-events: none; z-index: 0; }
+
+/* Button */
+.btn {
+  background-color: hsl(200, 68%, 64%);
+  border: none;
+  border-radius: 20px;
+  padding: 10px 24px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Features grid */
+.features {
+  display: grid;
+  gap: 28px;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 80px 24px;
+  background-color: hsl(218, 28%, 13%);
+  color: white;
+  justify-items: center;
+}
+.features .box { max-width: 350px; text-align: center; }
+.features img { margin-bottom: 10px; }
+
+/* Productive section */
+.productive {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  padding: 60px 24px;
+  background-color: hsl(218, 28%, 13%);
+}
+.productive-img img { width: 380px; max-width: 100%; height: auto; }
+.productive-content { max-width: 520px; }
+
+/* Profiles / testimonials */
+.profiles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 60px 24px;
+  background-color: hsl(218, 28%, 13%);
+}
+.testimonial { background: hsl(219, 30%, 18%); padding: 20px; border-radius: 6px; position: relative; }
+.testimonial .author { display: flex; gap: 12px; align-items: center; margin-top: 12px; }
+.testimonial img { width: 50px; height: 50px; border-radius: 50%; }
+
+/* Signup */
+.signup { background: hsl(219, 30%, 18%); padding: 80px 24px; text-align: center; }
+.signup-inner { max-width: 720px; margin: 0 auto; }
+.signup-form { margin-top: 18px; display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+.signup-form input[type="email"] { padding: 12px 16px; border-radius: 20px; border: none; width: 300px; max-width: 100%; }
+
+/* Footer */
+.site-footer {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  padding: 40px 24px;
+  background: #000;
+  color: #fff;
+}
+.footer-col { min-width: 200px; max-width: 360px; }
+.footer-logo { width: 90px; display: block; margin-bottom: 12px; }
+.contact { display: flex; gap: 12px; align-items: flex-start; }
+.contact-line { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+.site-footer ul { list-style: none; padding: 0; }
+
+/* Responsive breakpoints */
+@media (max-width: 900px) {
+  .features { grid-template-columns: 1fr 1fr; padding: 60px 20px; }
+  .productive { flex-direction: column-reverse; text-align: center; padding: 40px 20px; }
+  .underheader { padding-bottom: 80px; }
+  .intro-img { width: 480px; }
+  .profiles { grid-template-columns: repeat(2, 1fr); padding: 40px 20px; }
+}
+
+@media (max-width: 600px) {
+  header { flex-direction: column; gap: 16px; padding: 18px 16px; }
+  .nav-links { gap: 14px; font-size: 14px; }
+  .intro-img { width: 320px; }
+  h4 { font-size: 22px; padding: 0 8px; }
+  .features { grid-template-columns: 1fr; padding: 32px 16px; }
+  .productive { padding: 30px 16px; gap: 18px; }
+  .profiles { grid-template-columns: 1fr; padding: 24px 16px; }
+  .signup { padding: 48px 16px; }
+  .signup-form { flex-direction: column; align-items: center; }
+  .btn { width: 100%; max-width: 360px; }
+  .bg-curvy { bottom: -80px; }
+  .site-footer { padding: 24px 16px; }
+}
